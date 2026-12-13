@@ -209,7 +209,7 @@ Designed for obstacle negotiation and complex terrain.
 
 | **Walking_Back** | **Walking_Left** | **Trotting** |
 | :---: | :---: | :---: |
-| <img src="Images/gif/walk_back.gif" width="100%"> | <img src="Images/gif/walk_left.gif" width="100%"> | <img src="Images/gif/trot.gif" width="100%"> 
+| <img src="Images/gif/walk_back.gif" width="100%"> | <img src="Images/gif/walk_left.gif" width="100%"> | <img src="Images/gif/trot.gif" width="80%"> 
 
 </div>
 
